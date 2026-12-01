@@ -6,6 +6,10 @@ All notable changes to these rules are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Red in badges means an error only; the Ruby and Rails badges are blue.
+
 ## [0.1.0] - 2026-12-01
 
 ### Added
