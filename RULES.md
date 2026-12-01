@@ -307,13 +307,15 @@ Follows ci-workflows, not python-ai-rules:
    Docker, and the test and lint commands
 7. License
 
-Badges, in this order, exactly this style. Only CI status may show red, and
-only because a build failed:
+Badges, in this order, exactly this style. Red means an error: only the CI
+badge may show it, and only because a build failed. Never color a badge red
+for any other reason, including a brand color (Ruby's and Rails' logos are
+red; their badges are blue):
 
 ```markdown
 [![CI](https://github.com/OWNER/REPO/actions/workflows/ci.yaml/badge.svg)](https://github.com/OWNER/REPO/actions/workflows/ci.yaml)
-[![Ruby 4.0](https://img.shields.io/badge/ruby-4.0-CC342D?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
-[![Rails 8.1](https://img.shields.io/badge/rails-8.1-D30001?logo=rubyonrails&logoColor=white)](https://rubyonrails.org/)
+[![Ruby 4.0](https://img.shields.io/badge/ruby-4.0-blue?logo=ruby&logoColor=white)](https://www.ruby-lang.org/)
+[![Rails 8.1](https://img.shields.io/badge/rails-8.1-blue?logo=rubyonrails&logoColor=white)](https://rubyonrails.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 ```
 
@@ -321,7 +323,7 @@ The Ruby and Rails badges name the major.minor in `.ruby-version` and
 `Gemfile.lock`. For another license, use its SPDX id in the license badge
 (`License-Apache--2.0-yellow`). Add a release badge once tagged:
 `https://img.shields.io/github/v/release/OWNER/REPO?color=blue`. Any other
-badge uses `blue` (info) or `lightgrey` (neutral).
+badge uses `blue` (info) or `lightgrey` (neutral), never red or a shade of it.
 
 AI disclosure:
 
